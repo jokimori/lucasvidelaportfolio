@@ -531,6 +531,7 @@
   .slot .foto.principal img{object-fit:contain}
   .slot .miniaturas{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.5em; flex:0 0 auto}
   .slot .miniaturas .foto{aspect-ratio:1/1}
+  .slot .grid4 .foto{aspect-ratio:1/1}
 
   /* visor: flechas para recorrer las fotos de una obra */
   .visor .paso{position:fixed; top:50%; transform:translateY(-50%); width:44px; height:44px; border:0; border-radius:999px; background:rgba(0,0,0,.28); color:#F3F1ED; display:grid; place-items:center; cursor:pointer; opacity:.8}
@@ -781,9 +782,10 @@
       <button type="button" class="row" data-ir="libros"><span class="n">02</span><span>Libros</span></button>
       <button type="button" class="row" data-ir="diario"><span class="n">03</span><span>Diario · Fragmentos</span></button>
       <button type="button" class="row" data-ir="obra"><span class="n">04</span><span>Obra visual · Escultura</span></button>
-      <button type="button" class="row" data-ir="arqueologia"><span class="n">05</span><span>Arqueología de cada uno</span></button>
-      <button type="button" class="row" data-ir="sobre"><span class="n">06</span><span>Sobre mí</span></button>
-      <button type="button" class="row" data-ir="contacto"><span class="n">07</span><span>Contacto</span></button>
+      <button type="button" class="row" data-ir="pintura"><span class="n">05</span><span>Pintura</span></button>
+      <button type="button" class="row" data-ir="arqueologia"><span class="n">06</span><span>Arqueología de cada uno</span></button>
+      <button type="button" class="row" data-ir="sobre"><span class="n">07</span><span>Sobre mí</span></button>
+      <button type="button" class="row" data-ir="contacto"><span class="n">08</span><span>Contacto</span></button>
     </div>
   </div>
 
@@ -1013,7 +1015,7 @@
   <div data-title="Obra visual">
     <p class="eyebrow"><span class="num">04</span><span>Obra visual · Escultura</span></p>
     <h2 class="p-title">Una prolongación material de ese mismo mundo</h2>
-    <p class="p-intro">Nueve esculturas. Tocá una foto para verla en grande.</p>
+    <p class="p-intro">Veinticinco esculturas. Tocá una foto para verla en grande.</p>
     <div class="indice">
       <button type="button" class="row" data-ir="obra-persefone"><span class="n">01</span><span>Perséfone</span></button>
       <button type="button" class="row" data-ir="obra-sirena"><span class="n">02</span><span>Sirena</span></button>
@@ -1024,6 +1026,29 @@
       <button type="button" class="row" data-ir="obra-artemisa"><span class="n">07</span><span>Artemisa en miniatura</span></button>
       <button type="button" class="row" data-ir="obra-totem"><span class="n">08</span><span>Tótem de Rodas</span></button>
       <button type="button" class="row" data-ir="obra-torito"><span class="n">09</span><span>Torito</span></button>
+      <button type="button" class="row" data-ir="obra-st-10"><span class="n">10</span><span>Sin título I</span></button>
+    </div>
+  </div>
+
+  <!-- 04 · OBRA VISUAL · portadilla, continuación -->
+  <div data-title="Obra visual">
+    <p class="eyebrow"><span class="num">04</span><span>Obra visual · Escultura</span></p>
+    <div class="indice">
+      <button type="button" class="row" data-ir="obra-st-11"><span class="n">11</span><span>Sin título II</span></button>
+      <button type="button" class="row" data-ir="obra-st-12"><span class="n">12</span><span>Sin título III</span></button>
+      <button type="button" class="row" data-ir="obra-st-13"><span class="n">13</span><span>Sin título IV</span></button>
+      <button type="button" class="row" data-ir="obra-st-14"><span class="n">14</span><span>Sin título V</span></button>
+      <button type="button" class="row" data-ir="obra-st-15"><span class="n">15</span><span>Sin título VI</span></button>
+      <button type="button" class="row" data-ir="obra-st-16"><span class="n">16</span><span>Sin título VII</span></button>
+      <button type="button" class="row" data-ir="obra-st-17"><span class="n">17</span><span>Sin título VIII</span></button>
+      <button type="button" class="row" data-ir="obra-st-18"><span class="n">18</span><span>Sin título IX</span></button>
+      <button type="button" class="row" data-ir="obra-st-19"><span class="n">19</span><span>Sin título X</span></button>
+      <button type="button" class="row" data-ir="obra-st-20"><span class="n">20</span><span>Sin título XI</span></button>
+      <button type="button" class="row" data-ir="obra-st-21"><span class="n">21</span><span>Sin título XII</span></button>
+      <button type="button" class="row" data-ir="obra-st-22"><span class="n">22</span><span>Sin título XIII</span></button>
+      <button type="button" class="row" data-ir="obra-st-23"><span class="n">23</span><span>Sin título XIV</span></button>
+      <button type="button" class="row" data-ir="obra-st-24"><span class="n">24</span><span>Sin título XV</span></button>
+      <button type="button" class="row" data-ir="obra-st-25"><span class="n">25</span><span>Sin título XVI</span></button>
     </div>
   </div>
 
@@ -1153,45 +1178,432 @@
     </div>
   </div>
 
+  <!-- 04 · ESCULTURA · Sin título I -->
+  <div data-title="Sin título I" data-id="obra-st-10">
+    <p class="eyebrow"><span class="num">10</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título I</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-10-1.jpg" alt="Sin título I"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-10-2.jpg" alt="Sin título I, vista 2" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título II -->
+  <div data-title="Sin título II" data-id="obra-st-11">
+    <p class="eyebrow"><span class="num">11</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título II</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-11-1.jpg" alt="Sin título II"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-11-2.jpg" alt="Sin título II, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-11-3.jpg" alt="Sin título II, vista 3" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título III -->
+  <div data-title="Sin título III" data-id="obra-st-12">
+    <p class="eyebrow"><span class="num">12</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título III</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-12-1.jpg" alt="Sin título III"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-12-2.jpg" alt="Sin título III, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-12-3.jpg" alt="Sin título III, vista 3" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título IV -->
+  <div data-title="Sin título IV" data-id="obra-st-13">
+    <p class="eyebrow"><span class="num">13</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título IV</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-13-1.jpg" alt="Sin título IV"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-13-2.jpg" alt="Sin título IV, vista 2" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título V -->
+  <div data-title="Sin título V" data-id="obra-st-14">
+    <p class="eyebrow"><span class="num">14</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título V</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-14-1.jpg" alt="Sin título V"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-14-2.jpg" alt="Sin título V, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-14-3.jpg" alt="Sin título V, vista 3" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="3"><img src="obras/escultura-14-4.jpg" alt="Sin título V, vista 4" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título VI -->
+  <div data-title="Sin título VI" data-id="obra-st-15">
+    <p class="eyebrow"><span class="num">15</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título VI</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-15-1.jpg" alt="Sin título VI"></button>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título VII -->
+  <div data-title="Sin título VII" data-id="obra-st-16">
+    <p class="eyebrow"><span class="num">16</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título VII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-16-1.jpg" alt="Sin título VII"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-16-2.jpg" alt="Sin título VII, vista 2" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título VIII -->
+  <div data-title="Sin título VIII" data-id="obra-st-17">
+    <p class="eyebrow"><span class="num">17</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título VIII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-17-1.jpg" alt="Sin título VIII"></button>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título IX -->
+  <div data-title="Sin título IX" data-id="obra-st-18">
+    <p class="eyebrow"><span class="num">18</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título IX</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-18-1.jpg" alt="Sin título IX"></button>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título X -->
+  <div data-title="Sin título X" data-id="obra-st-19">
+    <p class="eyebrow"><span class="num">19</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título X</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-19-1.jpg" alt="Sin título X"></button>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XI -->
+  <div data-title="Sin título XI" data-id="obra-st-20">
+    <p class="eyebrow"><span class="num">20</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XI</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-20-1.jpg" alt="Sin título XI"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-20-2.jpg" alt="Sin título XI, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-20-3.jpg" alt="Sin título XI, vista 3" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="3"><img src="obras/escultura-20-4.jpg" alt="Sin título XI, vista 4" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XII -->
+  <div data-title="Sin título XII" data-id="obra-st-21">
+    <p class="eyebrow"><span class="num">21</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-21-1.jpg" alt="Sin título XII"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-21-2.jpg" alt="Sin título XII, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-21-3.jpg" alt="Sin título XII, vista 3" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XIII -->
+  <div data-title="Sin título XIII" data-id="obra-st-22">
+    <p class="eyebrow"><span class="num">22</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XIII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-22-1.jpg" alt="Sin título XIII"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-22-2.jpg" alt="Sin título XIII, vista 2" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XIV -->
+  <div data-title="Sin título XIV" data-id="obra-st-23">
+    <p class="eyebrow"><span class="num">23</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XIV</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-23-1.jpg" alt="Sin título XIV"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-23-2.jpg" alt="Sin título XIV, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-23-3.jpg" alt="Sin título XIV, vista 3" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="3"><img src="obras/escultura-23-4.jpg" alt="Sin título XIV, vista 4" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XV -->
+  <div data-title="Sin título XV" data-id="obra-st-24">
+    <p class="eyebrow"><span class="num">24</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XV</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-24-1.jpg" alt="Sin título XV"></button>
+      <div class="miniaturas">
+        <button type="button" class="foto" data-foto="1"><img src="obras/escultura-24-2.jpg" alt="Sin título XV, vista 2" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="2"><img src="obras/escultura-24-3.jpg" alt="Sin título XV, vista 3" loading="lazy"></button>
+        <button type="button" class="foto" data-foto="3"><img src="obras/escultura-24-4.jpg" alt="Sin título XV, vista 4" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 · ESCULTURA · Sin título XVI -->
+  <div data-title="Sin título XVI" data-id="obra-st-25">
+    <p class="eyebrow"><span class="num">25</span><span>Escultura</span></p>
+    <h3 class="o-title">Sin título XVI</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/escultura-25-1.jpg" alt="Sin título XVI"></button>
+    </div>
+  </div>
+
+  <!-- CARÁTULA · PINTURA -->
+  <div data-title="Pintura" data-id="pintura">
+    <div class="caratula">
+      <span class="c-num">05</span>
+      <div class="c-rule"></div>
+      <h2 class="c-title">Pintura</h2>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · portadilla -->
+  <div data-title="Pintura">
+    <p class="eyebrow"><span class="num">05</span><span>Pintura</span></p>
+    <h2 class="p-title">El color como otra forma del mismo mundo</h2>
+    <p class="p-intro">Catorce cuadros. Tocá una foto para verla en grande.</p>
+    <div class="indice">
+      <button type="button" class="row" data-ir="pintura-01"><span class="n">01</span><span>Sin título I</span></button>
+      <button type="button" class="row" data-ir="pintura-02"><span class="n">02</span><span>Sin título II</span></button>
+      <button type="button" class="row" data-ir="pintura-03"><span class="n">03</span><span>Sin título III</span></button>
+      <button type="button" class="row" data-ir="pintura-04"><span class="n">04</span><span>Sin título IV</span></button>
+      <button type="button" class="row" data-ir="pintura-05"><span class="n">05</span><span>Sin título V</span></button>
+      <button type="button" class="row" data-ir="pintura-06"><span class="n">06</span><span>Sin título VI</span></button>
+      <button type="button" class="row" data-ir="pintura-07"><span class="n">07</span><span>Sin título VII</span></button>
+      <button type="button" class="row" data-ir="pintura-08"><span class="n">08</span><span>Sin título VIII</span></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · portadilla, continuación -->
+  <div data-title="Pintura">
+    <p class="eyebrow"><span class="num">05</span><span>Pintura</span></p>
+    <div class="indice">
+      <button type="button" class="row" data-ir="pintura-09"><span class="n">09</span><span>Sin título IX</span></button>
+      <button type="button" class="row" data-ir="pintura-10"><span class="n">10</span><span>Sin título X</span></button>
+      <button type="button" class="row" data-ir="pintura-11"><span class="n">11</span><span>Sin título XI</span></button>
+      <button type="button" class="row" data-ir="pintura-12"><span class="n">12</span><span>Sin título XII</span></button>
+      <button type="button" class="row" data-ir="pintura-13"><span class="n">13</span><span>Sin título XIII</span></button>
+      <button type="button" class="row" data-ir="pintura-14"><span class="n">14</span><span>Sin título XIV</span></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título I -->
+  <div data-title="Sin título I" data-id="pintura-01">
+    <p class="eyebrow"><span class="num">01</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título I</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-01.jpg" alt="Sin título I"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título II -->
+  <div data-title="Sin título II" data-id="pintura-02">
+    <p class="eyebrow"><span class="num">02</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título II</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-02.jpg" alt="Sin título II"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título III -->
+  <div data-title="Sin título III" data-id="pintura-03">
+    <p class="eyebrow"><span class="num">03</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título III</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-03.jpg" alt="Sin título III"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título IV -->
+  <div data-title="Sin título IV" data-id="pintura-04">
+    <p class="eyebrow"><span class="num">04</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título IV</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-04.jpg" alt="Sin título IV"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título V -->
+  <div data-title="Sin título V" data-id="pintura-05">
+    <p class="eyebrow"><span class="num">05</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título V</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-05.jpg" alt="Sin título V"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título VI -->
+  <div data-title="Sin título VI" data-id="pintura-06">
+    <p class="eyebrow"><span class="num">06</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título VI</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-06.jpg" alt="Sin título VI"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título VII -->
+  <div data-title="Sin título VII" data-id="pintura-07">
+    <p class="eyebrow"><span class="num">07</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título VII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-07.jpg" alt="Sin título VII"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título VIII -->
+  <div data-title="Sin título VIII" data-id="pintura-08">
+    <p class="eyebrow"><span class="num">08</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título VIII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-08.jpg" alt="Sin título VIII"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título IX -->
+  <div data-title="Sin título IX" data-id="pintura-09">
+    <p class="eyebrow"><span class="num">09</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título IX</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-09.jpg" alt="Sin título IX"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título X -->
+  <div data-title="Sin título X" data-id="pintura-10">
+    <p class="eyebrow"><span class="num">10</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título X</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-10.jpg" alt="Sin título X"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título XI -->
+  <div data-title="Sin título XI" data-id="pintura-11">
+    <p class="eyebrow"><span class="num">11</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título XI</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-11.jpg" alt="Sin título XI"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título XII -->
+  <div data-title="Sin título XII" data-id="pintura-12">
+    <p class="eyebrow"><span class="num">12</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título XII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-12.jpg" alt="Sin título XII"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título XIII -->
+  <div data-title="Sin título XIII" data-id="pintura-13">
+    <p class="eyebrow"><span class="num">13</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título XIII</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-13.jpg" alt="Sin título XIII"></button>
+    </div>
+  </div>
+
+  <!-- 05 · PINTURA · Sin título XIV -->
+  <div data-title="Sin título XIV" data-id="pintura-14">
+    <p class="eyebrow"><span class="num">14</span><span>Pintura</span></p>
+    <h3 class="o-title">Sin título XIV</h3>
+    <div class="obra" data-galeria>
+      <button type="button" class="foto principal" data-foto="0"><img src="obras/pintura-14.jpg" alt="Sin título XIV"></button>
+    </div>
+  </div>
+
   <!-- CARÁTULA · ARQUEOLOGÍA DE CADA UNO -->
   <div data-title="Arqueología" data-id="arqueologia">
     <div class="caratula">
-      <span class="c-num">05</span>
+      <span class="c-num">06</span>
       <div class="c-rule"></div>
       <h2 class="c-title">Arqueología de cada uno</h2>
     </div>
   </div>
 
-  <!-- 05 · ARQUEOLOGÍA DE CADA UNO -->
+  <!-- 06 · ARQUEOLOGÍA DE CADA UNO -->
   <div data-title="Arqueología">
-    <p class="eyebrow"><span class="num">05</span><span>Proyecto especial</span></p>
+    <p class="eyebrow"><span class="num">06</span><span>Proyecto especial</span></p>
     <h2 class="p-title">Arqueología de cada uno</h2>
     <p class="p-intro">Una investigación sobre memoria, objetos, infancia, restos y formas que permanecen: donde escritura, escultura, fotografía y archivo se unen.</p>
-    <div class="grid4">
-      <div class="ph">Piedra</div>
-      <div class="ph">Objeto</div>
-      <div class="ph">Fotografía</div>
-      <div class="ph">Dibujo</div>
-      <div class="ph">Escultura pequeña</div>
-      <div class="ph">Fotografía</div>
-      <div class="ph">Objeto</div>
-      <div class="ph">Resto</div>
+    <div class="grid4" data-galeria>
+      <button type="button" class="foto" data-foto="0"><img src="obras/arqueologia-01.jpg" alt="Arqueología de cada uno, imagen 1" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="1"><img src="obras/arqueologia-02.jpg" alt="Arqueología de cada uno, imagen 2" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="2"><img src="obras/arqueologia-03.jpg" alt="Arqueología de cada uno, imagen 3" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="3"><img src="obras/arqueologia-04.jpg" alt="Arqueología de cada uno, imagen 4" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="4"><img src="obras/arqueologia-05.jpg" alt="Arqueología de cada uno, imagen 5" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="5"><img src="obras/arqueologia-06.jpg" alt="Arqueología de cada uno, imagen 6" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="6"><img src="obras/arqueologia-07.jpg" alt="Arqueología de cada uno, imagen 7" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="7"><img src="obras/arqueologia-08.jpg" alt="Arqueología de cada uno, imagen 8" loading="lazy"></button>
     </div>
     <p class="nota">Un texto breve puede acompañar el conjunto, sin explicarlo. La imagen tiene protagonismo.</p>
+  </div>
+
+  <!-- 06 · ARQUEOLOGÍA · 2 -->
+  <div data-title="Arqueología">
+    <p class="eyebrow"><span class="num">06</span><span>Arqueología de cada uno</span></p>
+    <div class="grid4" data-galeria>
+      <button type="button" class="foto" data-foto="0"><img src="obras/arqueologia-09.jpg" alt="Arqueología de cada uno, imagen 9" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="1"><img src="obras/arqueologia-10.jpg" alt="Arqueología de cada uno, imagen 10" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="2"><img src="obras/arqueologia-11.jpg" alt="Arqueología de cada uno, imagen 11" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="3"><img src="obras/arqueologia-12.jpg" alt="Arqueología de cada uno, imagen 12" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="4"><img src="obras/arqueologia-13.jpg" alt="Arqueología de cada uno, imagen 13" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="5"><img src="obras/arqueologia-14.jpg" alt="Arqueología de cada uno, imagen 14" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="6"><img src="obras/arqueologia-15.jpg" alt="Arqueología de cada uno, imagen 15" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="7"><img src="obras/arqueologia-16.jpg" alt="Arqueología de cada uno, imagen 16" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="8"><img src="obras/arqueologia-17.jpg" alt="Arqueología de cada uno, imagen 17" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="9"><img src="obras/arqueologia-18.jpg" alt="Arqueología de cada uno, imagen 18" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="10"><img src="obras/arqueologia-19.jpg" alt="Arqueología de cada uno, imagen 19" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="11"><img src="obras/arqueologia-20.jpg" alt="Arqueología de cada uno, imagen 20" loading="lazy"></button>
+    </div>
+  </div>
+
+  <!-- 06 · ARQUEOLOGÍA · 3 -->
+  <div data-title="Arqueología">
+    <p class="eyebrow"><span class="num">06</span><span>Arqueología de cada uno</span></p>
+    <div class="grid4" data-galeria>
+      <button type="button" class="foto" data-foto="0"><img src="obras/arqueologia-21.jpg" alt="Arqueología de cada uno, imagen 21" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="1"><img src="obras/arqueologia-22.jpg" alt="Arqueología de cada uno, imagen 22" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="2"><img src="obras/arqueologia-23.jpg" alt="Arqueología de cada uno, imagen 23" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="3"><img src="obras/arqueologia-24.jpg" alt="Arqueología de cada uno, imagen 24" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="4"><img src="obras/arqueologia-25.jpg" alt="Arqueología de cada uno, imagen 25" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="5"><img src="obras/arqueologia-26.jpg" alt="Arqueología de cada uno, imagen 26" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="6"><img src="obras/arqueologia-27.jpg" alt="Arqueología de cada uno, imagen 27" loading="lazy"></button>
+      <button type="button" class="foto" data-foto="7"><img src="obras/arqueologia-28.jpg" alt="Arqueología de cada uno, imagen 28" loading="lazy"></button>
+    </div>
   </div>
 
   <!-- CARÁTULA · SOBRE MÍ -->
   <div data-title="Sobre mí" data-id="sobre">
     <div class="caratula">
-      <span class="c-num">06</span>
+      <span class="c-num">07</span>
       <div class="c-rule"></div>
       <h2 class="c-title">Sobre mí</h2>
     </div>
   </div>
 
-  <!-- 06 · SOBRE MÍ -->
+  <!-- 07 · SOBRE MÍ -->
   <div data-title="Sobre mí">
-    <p class="eyebrow"><span class="num">06</span><span>Sobre mí</span></p>
+    <p class="eyebrow"><span class="num">07</span><span>Sobre mí</span></p>
     <h2 class="p-title">Sobre mí</h2>
     <div class="bio">
       <p>Lucas Videla nació en Buenos Aires en 1973. Es abogado, escritor y desarrolla una obra visual centrada en formas orgánicas, cavidades, restos y objetos vinculados a una arqueología personal.</p>
@@ -1202,15 +1614,15 @@
   <!-- CARÁTULA · CONTACTO -->
   <div data-title="Contacto" data-id="contacto">
     <div class="caratula">
-      <span class="c-num">07</span>
+      <span class="c-num">08</span>
       <div class="c-rule"></div>
       <h2 class="c-title">Contacto</h2>
     </div>
   </div>
 
-  <!-- 07 · CONTACTO -->
+  <!-- 08 · CONTACTO -->
   <div data-title="Contacto">
-    <p class="eyebrow"><span class="num">07</span><span>Contacto</span></p>
+    <p class="eyebrow"><span class="num">08</span><span>Contacto</span></p>
     <h2 class="p-title">Para escribir, leer o ver la obra.</h2>
     <div class="links" style="flex-direction:column; gap:.9em; margin-top:1.6em; align-items:flex-start">
       <a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a>
