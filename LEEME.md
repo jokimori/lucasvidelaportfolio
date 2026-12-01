@@ -64,7 +64,7 @@ el primero es la tapa y el último la contratapa.
 ## Antes de publicarlo, completar
 
 - **Contacto**: el mail y los enlaces son de ejemplo (`correo@ejemplo.com`, `#`).
-- **Obra visual** y **Arqueología de cada uno**: los recuadros son marcadores de
+- **Escultura y obras** y **Arqueología de cada uno**: los recuadros son marcadores de
   posición. Para poner una foto, reemplazá
   `<div class="ph">Escultura</div>` por
   `<div class="ph"><img src="obras/lo-que-sea.jpg" alt="..."></div>`
@@ -72,3 +72,10 @@ el primero es la tapa y el último la contratapa.
   todavía dicen "Título s/t · Material · año".
 - **El rótulo de arriba a la izquierda** dice "Carpeta". Está en
   `<span class="mark">Carpeta</span>`, por si preferís "Lucas Videla".
+
+## Fotos
+
+Cada foto se muestra en su proporción real, sin fondos ni recortes. Al agregar una,
+poné en el `<button class="foto">` un `style="--ar:ANCHO/ALTO"` (por ejemplo
+`style="--ar:0.6667"` para una vertical 2:3) y en el `<img>` sus `width` y `height`.
+Las galerías de Arqueología arman solas filas justificadas que entran en la hoja.
